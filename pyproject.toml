@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "klotski"
+version = "0.1.0"
+description = "Steganographic one-time pad cipher based on Klotski sliding block puzzles"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "cryptography>=40",
+]
+
+[project.scripts]
+klotski = "klotski.cli:main"
+
+[tool.setuptools.packages.find]
+where = [".."]
+include = ["klotski*"]

@@ -1,0 +1,8 @@
+README.md
+pyproject.toml
+klotski.egg-info/PKG-INFO
+klotski.egg-info/SOURCES.txt
+klotski.egg-info/dependency_links.txt
+klotski.egg-info/entry_points.txt
+klotski.egg-info/requires.txt
+klotski.egg-info/top_level.txt
